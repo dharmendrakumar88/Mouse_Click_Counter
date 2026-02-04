@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mouse Click Counter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8ea76;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .counter-box {
+            background: white;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        .count {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #2c3e50;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background-color: #3498db;
+            color: white;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="counter-box">
+        <h1>Mouse Click Counter</h1>
+        <div class="count" id="count">0</div>
+        <button onclick="increaseCount()">Click Me</button>
+    </div>
+
+    <script>
+        let counter = 0;
+
+        function increaseCount() {
+            counter++;
+            document.getElementById("count").innerText = counter;
+        }
+    </script>
+
+</body>
+</html>
